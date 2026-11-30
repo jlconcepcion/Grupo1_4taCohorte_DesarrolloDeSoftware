@@ -8,6 +8,7 @@
     "dev": "nodemon src/server.js",
     "seed": "node src/scripts/seed.js",
     "migrate": "node src/scripts/migrate.js",
+    "seed:escalabilidad": "node src/scripts/seed_escalabilidad.js",
     "test": "jest"
   },
   "jest": {
